@@ -15,6 +15,8 @@ Move the Windows 11 taskbar to any edge of the screen: pick **Left**, **Top**, *
 > [!WARNING]
 > The app depends on how Explorer works internally, and a Windows update may change that. If the entries stop showing up or you can no longer drag the taskbar after an update, please open an issue.
 
+ℹ️ Other apps that change how the taskbar looks or behaves can interfere with Taskbar Anywhere and cause problems. If something doesn't work as expected, try turning those apps off first.
+
 ## Requirements
 
 ✅ Windows 11 **26H2** (build **26300**) or newer  
