@@ -22,7 +22,18 @@ Move the Windows 11 taskbar to any edge of the screen: pick **Left**, **Top**, *
 
 ## Installation
 
-Download the installer for your architecture and open it:
+### Microsoft Store
+
+Get the app from the [Microsoft Store](https://apps.microsoft.com/detail/9NWCGKV5JSGF). The Store
+installs it and keeps it up to date.
+
+<a href="https://get.microsoft.com/installer/download/9nwcgkv5jsgf?referrer=appbadge" target="_self">
+  <img src="https://get.microsoft.com/images/en-us%20light.svg" width="240"/>
+</a>
+
+### App Installer
+
+Or download the installer for your architecture and open it:
 
 | Architecture | Installer |
 |---|---|
